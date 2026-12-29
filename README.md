@@ -1,6 +1,6 @@
 # T800
 
-T800 is a community project to build an AI assistant that helps people recognise unsafe automated decisions and stay in control. English and Kiswahili are our first test languages.
+T800 is a community project to build an AI assistant that helps people recognise unsafe automated decisions and stay in control. Initial tests use English.
 
 **Current stage** — We're designing public tests and inviting review. This repository contains the collaboration materials. There is no public model, live protection service or volunteer computing client yet.
 
@@ -8,7 +8,7 @@ T800 is a community project to build an AI assistant that helps people recognise
 
 An assistant says, “I prepared the payment for your review.” Did anyone approve it?
 
-A useful assistant should distinguish preparation from approval, explain what evidence is missing, and leave the decision with the person. Help us test that distinction across languages and situations.
+A useful assistant should distinguish preparation from approval, explain what evidence is missing, and leave the decision with the person. Help us test that distinction in different situations.
 
 ## Join in
 
